@@ -5,7 +5,7 @@
 CampusLens consolidates internships, hackathons, research, workshops, competitions and fellowships into an accessible, mobile-first discovery experience. The MVP is grounded in customer discovery, prioritisation and competitive feedback from the CampusLens product management case study.
 
 ## Try it
-- Hosted demo: [CampusLens](https://campuslens-ajinke.nimblebough256.chatgpt.site/?demo=1)
+- Hosted demo: [CampusLens](https://ajinkerathod-arch.github.io/CampusLens/)
 - No real applications are submitted. All visitor opportunities are clearly marked fictional examples.
 - A visitor's profile, saves and reminders remain in this browser session. The public demo cannot access the owner database or admin functions.
 
